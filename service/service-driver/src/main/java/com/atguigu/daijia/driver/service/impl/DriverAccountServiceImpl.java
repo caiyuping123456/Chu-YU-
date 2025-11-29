@@ -39,6 +39,7 @@ public class DriverAccountServiceImpl extends ServiceImpl<DriverAccountMapper, D
         DriverAccountDetail driverAccountDetail = new DriverAccountDetail();
         BeanUtils.copyProperties(transferForm, driverAccountDetail);
         driverAccountDetailMapper.insert(driverAccountDetail);
+        int a = 1;//测试
         return true;
     }
 }
